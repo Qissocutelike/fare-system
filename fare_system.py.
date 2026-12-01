@@ -86,3 +86,5 @@ print(f"Jeepney fare, 10 km: {jeep.compute_fare(10):.2f}")
 print(trike.describe())
 print(f"Tricycle fare, 2 km: {trike.compute_fare(2):.2f}")
 print(f"Tricycle fare, 5 km: {trike.compute_fare(5):.2f}")
+
+# Note: My partner was Martha Hiceta, but we had bad internet signals and we may had have some scheduling problems including me sleeping early, and her sleeping up late. So we advised we were partners who helped eachother, but did the developer A and B entirely up to ourselves to work on it. 
